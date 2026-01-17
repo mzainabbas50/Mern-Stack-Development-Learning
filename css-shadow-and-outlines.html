@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Shadows And Outlines</title>
+    <style>
+
+        /* Box Shadow -  is a popular CSS property that enables designers to add shadow effects around an element's frame. It can be used to give any element, be it a div, image, or button, a 3D feel or to emphasize on hover */
+        .box{
+            border: 2px solid black;
+            padding: 34px;
+            margin: 40px;
+            box-shadow: -15px 10px 15px 5px #3b021d;
+            
+        }
+
+        /* Text Shadow - text-shadow is utilized to give shadows specifically to the text. It can elevate the readability of the text or give it an elegant appearance. */
+        .text{
+            text-align: center;
+            padding: 43px;
+            margin: 40px;
+            text-shadow: 5px 10px 5px #300000;
+        }
+
+        /* Outline Property - An outline is a line that is drawn around elements, outside the borders, to make the element "stand out". It's commonly used for accessibility purposes, like highlighting focused elements. */
+        .outline{
+            outline: 2px solid brown;
+            outline-offset: 2px;/* outline can be bigger or shorter. */
+            border-radius: 20px;
+            border: 2px solid black;
+            
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Box Shadow -->
+    <div class="box">
+        <h1>Box Shadow</h1>
+        <h2>box-shadow: h-offset v-offset blur spread color inset;</h2>
+            <ol>
+                <li>h-offset and v-offset: Determines the shadow's horizontal and vertical position</li>
+                <li>blur: The larger the value, the blurrier the shadow.</li>
+                <li>spread: Expands or shrinks the shadow size.</li>
+                <li>color: Defines the shadow color.</li>
+                <li>inset: Makes the shadow inner.</li>
+            </ol>
+            <h3>Eg:- .div-element { 
+                box-shadow: 5px 5px 15px 5px #888888;
+            }</h3>
+        
+    </div>
+    <!-- Text Shadow -->
+    <div class="text">
+        <h1>Text Shadow</h1>
+        <h2>text-shadow: h-offset v-offset blur color;</h2>
+        <h3>Eg: .text-element { text-shadow: 2px 2px 4px #888888; } </h3>
+
+    </div>
+
+    <!-- Outline Property -->
+     <div class="outline">
+        <h1>Outline Property</h1>
+        <h2>outline: width style color;</h2>
+        <ol>
+            <li>width: Sets the outline width.</li>
+            <li>style: Determines the style of the outline such as solid, dotted, or dashed.</li>
+            <li>color: Sets the outline color.</li>
+        </ol>
+        <h3>Eg: .button-element:focus { outline: 2px solid blue; }</h3>
+
+        <h2>Differences between Outlines and Borders:</h2>
+        <ul> 
+            <li>Position: Outlines don't take up space; they're drawn around the element, outside of any border.</li>
+            <li>Offset: Using the outline-offset property, you can set the space between an outline and the edge or border of an element.</li>
+            <li>Width: Borders can have varying widths on different sides, outlines have a uniform width.</li>
+            <li>Rounded Corners: Borders can have rounded corners using border-radius, while outlines generally cannot.</li>
+        </ul>
+     </div>
+</body>
+</html>

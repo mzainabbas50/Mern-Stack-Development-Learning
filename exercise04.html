@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Color Nav Bar</title>
+    <style>
+        :root{
+            --bodycolor: #121212;
+            --navcolor1: #444444;
+            --bodyseccolor: #B0B0B0;
+            --navcolor2: #444444;
+        }
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        body{
+            background-color: var(--bodyseccolor);
+        }
+        nav{
+            background-color: var(--navcolor2);
+            
+        }
+        ul {
+            display: inline-flex;
+            list-style: none;
+            padding: 25px;
+            box-sizing: border-box;
+            
+        }
+        ul li{
+            padding: 25px;
+            box-sizing: border-box;
+            
+        }
+        ul li a{
+            text-decoration: none;
+            font-weight: bold;
+            color: var(--bodycolor);
+            font-size: 22px;
+        }
+        ul li a:hover{
+            color: var(--bodyseccolor);
+            box-shadow: 3px 3px 10px #888888;
+            border-radius: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+    <nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/">Projects</a></li>
+            <li><a href="/">About</a></li>
+            <li><a href="/">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+</body>
+</html>

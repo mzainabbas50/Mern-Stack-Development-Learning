@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Transition Property</title>
+    <style>
+        .container{
+            background-color: red;
+            width: 50vw;
+            height: 40vh;
+        }
+        .box{
+            background-color: aquamarine;
+            width: 5vw;
+            height: 4vh;
+
+            /* property → the CSS property you want to animate (width, height, color, etc.). Use all to apply transitions to all animatable properties. */
+            transition-property: transform, background-color;
+
+            /* duration → how long the transition takes (e.g., 2s, 500ms). */
+            transition-duration: 3s;
+
+            /* timing-function → how the transition progresses over time (ease, linear, ease-in, ease-out, ease-in-out, or custom cubic-bezier). */
+            transition-timing-function:ease-in-out;
+
+            /* delay → wait before the transition starts. */
+            transition-delay: 1s;
+
+            /* SYNTAX:- 
+            transition: property duration timing-function delay; */
+            /* transition: all 3s ease-in-out 1s; */
+            
+        }
+        .translate{
+            transform: translateX(10vw) translateY(10vh) scale(2);
+            background-color: blue;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box translate"></div>
+    </div>
+</body>
+</html>

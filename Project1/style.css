@@ -1,0 +1,347 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: black;
+}
+
+.main{
+    background-image: url("bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1500px, 100vw);
+    height: 70vh;
+    position: relative;
+}
+.main .box{
+    height: 70vh;
+    width: 100%;
+    opacity: 0.75;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+nav{
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 55px;
+    
+    
+}
+nav img{
+    top: 15px;
+    right: 120px;
+    position: relative;
+    z-index: 10;
+    opacity: 0.9;
+}
+nav button{
+    top: 15px;
+    left: 120px;
+    position: relative;
+    z-index: 10;
+    border-radius: 5px;
+    padding: 8px 20px;
+    border: none;
+    background-color: rgb(207, 2, 2);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif  ;
+    
+}
+nav button:hover{
+    position: relative;
+    border-radius: 5px;
+    padding: 8px 20px;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(143, 8, 8);
+    opacity: 0.76;
+
+}
+
+.text{
+    color: white;
+    position: relative;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    height: calc(100% - 55px);
+    justify-content: center;
+    flex-direction: column ;
+    font-family: "Martel Sans", sans-serif;
+    padding: 0 30px;
+    /* gap: 11px; */
+}
+
+
+.text> :first-child{
+    font-weight: 800;
+    font-size: 56px;
+    line-height: 70px;
+    font-style: normal;
+    text-align: center;
+    
+}
+
+.text> :nth-child(2){
+    font-weight: 500;
+    font-size: 20px;
+    line-height: normal;
+    font-style: normal;
+    text-align: center;
+}
+
+.text> :nth-child(3){
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 70px;
+    font-style: normal;
+    text-align: center;
+} 
+
+.text .signIn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.text div button{
+    background-color: rgb(207, 1, 1);
+    color: white;
+    border-radius: 7px;
+    padding: 15px 50px;
+    font-weight: bolder;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text div button:hover{
+    border-radius: 7px;
+    padding: 15px 50px;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(143, 8, 8);
+    opacity: 0.76;
+}
+
+.text div input{
+    box-sizing: border-box;
+    padding: 18px 170px 18px 20px;
+    font-weight: bolder;
+    font-size: 15px;
+    background-color: rgba(20, 20, 20, 0.61);
+    border-radius: 7px;
+    color: white;
+}
+.seperation{
+    height: 7px;
+    background-color: rgb(77, 74, 74);
+    position: relative;
+    z-index: 10;
+    
+}
+
+.first{
+    display: flex;
+    justify-content: center;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+
+
+}
+
+.secImg{
+    position: relative;
+}
+.secImg img{
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+    top: 7px;
+    
+    
+}
+
+.secImg video{
+    position: absolute;
+    top: 51px;
+    right: 0;
+    width: 30vw;
+    height: 30vh;
+}
+
+.first> div{
+    display: flex;
+    flex-direction: column;
+}
+
+.first> div :nth-child(1){
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    font-weight: bolder;
+    
+}
+
+.first> div :nth-child(2){
+    font-size: 20px;
+    
+}
+
+.faqs{
+    
+    color: white;
+    padding-top: 80px;
+    
+}
+
+.faqs h2{
+    
+    padding-left: 17vw;
+    font-size: 30px;
+}
+
+.faqs .box{
+    display: flex;
+    background-color: rgba(128, 128, 128, 0.363);
+    padding: 34px;
+    max-width: 60vw;
+    align-items: center;
+    position: relative;
+    margin: 20px auto;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.faqs .box:hover{
+    background-color: rgba(128, 128, 128, 0.568);
+}
+
+.faqs .box span{
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+
+}
+.faqs .signIn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.faqs div button{
+    background-color: rgb(207, 1, 1);
+    color: white;
+    border-radius: 7px;
+    padding: 15px 70px;
+    font-weight: bolder;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.faqs div button:hover{
+    border-radius: 7px;
+    padding: 15px 70px;
+    color: white;
+    font-weight: bold;
+    background-color: rgb(143, 8, 8);
+    opacity: 0.76;
+    
+    
+}
+
+.faqs div input{
+    box-sizing: border-box;
+    padding: 18px 250px 18px 20px;
+    font-weight: bolder;
+    font-size: 15px;
+    background-color: rgba(20, 20, 20, 0.61);
+    border-radius: 7px;
+    color: white;
+}
+
+.faqs div input:hover{
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+
+.faqs .signin{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    margin-top: 50px;
+    
+    
+    
+}
+
+.links{
+    display: grid;
+    margin-left: 75px;
+    margin-top: 60px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    
+    
+}
+
+.links a{
+    color: rgb(184, 177, 177);
+    font-weight: 300px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+.links a:hover{
+    color: rgb(230, 220, 220);
+    text-shadow: 2px 2px 2px rgb(226, 20, 20);
+
+}
+
+h4 a{
+    display: flex;
+    color: rgb(184, 177, 177);
+    margin-left: 75px;
+    margin-top: 70px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h4 a:hover{
+    color: rgb(230, 220, 220);
+    text-shadow: 1px 1px 1px rgb(226, 20, 20);
+
+}
+
+footer{
+    height: 100px;
+    color: rgb(184, 177, 177);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 75px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+
+}
+

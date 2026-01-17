@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Box Model</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+        }
+        .box{
+            background-color: aqua;
+        }
+        .box1{
+            color: yellow;
+            padding: 10px;
+            margin: 5px;
+            border: 2px solid blueviolet;
+            height: 200px;
+            /* if applying padding border and margin and want height or width to be 200px then apply box-sizing otherwise only height or width will be 200px and overall size of the box will increase. */
+            box-sizing: border-box;
+        }
+        .box2{
+            color: red;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box box1">I am a box</div>
+    <div class="box box2">I am another box</div>
+</body>
+</html>

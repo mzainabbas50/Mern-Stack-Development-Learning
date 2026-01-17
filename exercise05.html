@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designing the layout</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+
+        body{
+            background-color: black;
+        }
+
+        header{
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .mynav{
+            background-color: pink;
+            padding: 30px 40px;
+            
+            
+            
+        }
+        ul li{
+            display: inline;
+            padding: 20px;
+            box-sizing: border-box;
+            padding: 30px 90px;
+            list-style: none;
+            
+        }
+        .background{
+            background-color: green;
+            border: 2px solid green;
+            height: 100vh;
+            width: 98.6vw;
+            display: flex;
+            
+            
+        }
+        .right{
+            border: 2px solid pink;
+            width: 40vw;
+            height: 80vh;
+            background-color: pink;
+            margin: 55px 55px 55px 65px;
+            display: flex
+        }
+        .left{
+            border: 2px solid rgb(46, 129, 197);
+            width: 40vw;
+            height: 80vh;
+            background-color: rgb(50, 136, 175);
+            margin: 55px;
+            display: flex;
+        }
+        .bottom{
+            border: 2px solid rgb(250, 250, 250);
+            border-radius: 20px;
+            text-align: center;
+            padding: 60px;
+            width: 60vw;
+            margin-left: 190px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .bottom p{
+            color: white;
+            font-size: 26px;
+            font-weight: 700;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        footer{
+            border: 2px solid white;
+            background-color: white;
+            padding: 30px;
+        }
+        img{
+            border-radius: 100px;
+            position: fixed;
+            right: 40px;
+            bottom: 140px;
+            z-index: 1000;
+            
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="mynav">
+            <ul>
+                <li>Home</li>
+                <li>Services</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="background">
+            <div class="right"></div>
+            <div class="left"></div>
+        </div>
+    </main>
+    <section>
+        <div class="bottom">
+            <p>Welcome to this Sigma Web Development Express</p>
+            <img width="50" height="50"  src="high-speed-railway-commuter-train.webp" alt="">
+        </div>
+    </section>
+    <footer></footer>
+
+</body>
+</html>

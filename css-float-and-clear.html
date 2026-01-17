@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Float And Clear Property</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .cards{
+            border: 9px solid black;
+            display: flow-root; /* agr kuch container se overflow kr rhaa hai tou is property ko use karain ghe tou wo overflow nae hoga. */
+        }
+        .card{
+            border: 2px solid red;;
+        }
+        /* Float Property: text jo hai wo image ke bd new line se ata hai but float property use kr keh usse hum move krwa sakhte hain. */
+        img{
+            float: left;
+        }
+
+        /* Clear Property: agr koi element float nae krna chahta tou usmain clear property use krlo. */
+
+        div:nth-child(3){
+            background-color: rgb(94, 72, 45);
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="cards">
+        <img width="230px" src="https://images.pexels.com/photos/30180962/pexels-photo-30180962.jpeg" alt="Dublin during christmas time">
+        <div class="card">Lorem ipsum, dolor sit amet consectetur adipisicing elit. A voluptas accusantium praesentium inventore possimus impedit quaerat. Veniam doloribus fugiat ea error aperiam odio illum sit odit, aspernatur ducimus. Inventore sed laborum beatae culpa totam!</div>
+        <div class="card">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nihil dolorum suscipit tempore mollitia distinctio, nemo similique aspernatur dolor autem doloremque voluptas culpa tenetur fugiat saepe numquam ratione voluptatum fuga aliquid vero quod, aliquam blanditiis omnis itaque. Nesciunt, quod, veniam facilis molestiae hic perspiciatis iste dolor quae ipsa officia illo sapiente voluptatum, quisquam optio! Consectetur molestias harum aperiam veniam nobis quos est distinctio non eveniet dolorum. Fuga alias eius ratione officia nesciunt repellendus cum nobis ea saepe, blanditiis repudiandae iste, quibusdam magni. Odio accusantium nihil explicabo iusto? Sit cumque similique inventore magni sint totam cum repellendus maxime ullam id quos error dolorem eveniet nostrum, accusantium aspernatur aliquam, possimus voluptate alias exercitationem aut minus ea, quaerat iure. Aliquid totam temporibus aspernatur voluptatum obcaecati quibusdam quaerat soluta illo sint ipsam voluptate ipsum minima, eum blanditiis exercitationem, ipsa quo deleniti laboriosam repudiandae molestias, in libero enim sunt. Ad, dignissimos labore autem sunt ut perferendis, cumque quibusdam fugit aut quae suscipit minus odit? Ducimus pariatur commodi distinctio, magni velit quas odit voluptas adipisci, non explicabo cupiditate nostrum accusamus exercitationem provident nulla rem in dolorum consectetur aut odio unde. Praesentium quia tenetur voluptatum nesciunt nihil doloremque perspiciatis explicabo deserunt non, provident iste! Quas saepe facilis, magnam perferendis animi, enim minima necessitatibus deleniti eveniet neque optio reprehenderit numquam iusto. Veniam ipsam fugit, ut quasi possimus aperiam necessitatibus optio consequuntur reprehenderit. Modi nam eos fugit est autem commodi atque nulla, ipsa vitae. Voluptates quasi quas dignissimos eos accusantium veritatis exercitationem, expedita alias accusamus pariatur natus magnam incidunt cumque voluptatum at, officia vitae obcaecati voluptatem? Vitae nobis quisquam quis ab assumenda nisi? Temporibus, rem. Id molestiae recusandae corrupti deserunt? Eum, assumenda eaque vel molestiae debitis est totam magni explicabo, provident libero nam delectus quidem ratione nostrum exercitationem amet quae repellendus optio? Nostrum facere debitis molestiae, possimus voluptate velit. Saepe.</div>
+        <div class="card">Card 3</div>
+    </div>
+</body>
+</html>

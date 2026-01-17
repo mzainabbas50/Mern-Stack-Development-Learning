@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - transforms</title>
+    <style>
+        .box{
+            width: 50px;
+            height: 50px;
+            background: hsla(151 26.4% 45.7% / 0.54);
+            border: 2px solid black;
+            transform: rotate(43deg);
+
+            /* (0-1)turn means (0-360deg) - 0.25turn means 90deg && 0.5turn means 180deg && 1turn means 360deg */
+            /* transform: rotate(00.25turn);   */
+
+            /* Rotating around axis */
+            /* transform: rotateX(40deg); */
+            /* transform: rotateY(98deg); */
+            /* transform: rotateZ(20deg); */
+            
+            /* Scale property is used to make object bigger.-- we can use it seperately using scaleX and scaleY to make either side bigger */
+            /* transform: scale(1.5) */
+
+            /* This code will increase the width and height by 1.4 and 1.2 times the original, respectively. */
+            /* transform: scale(1.4, 1.2); */
+            
+            /* Skew Property:- This property helps in adding a slant or skew to a division. (Skew: A pair of lines neither intersecting nor parallel) */
+            /* transform: skew(40deg); */
+            /* transform: skewY(40deg); */
+            /* transform: skewX(40deg); */
+
+            /* Translate Property - This property transforms the element’s position along x or y or both x and y directions. */
+            /* transform: translate(500px); */
+            /* transform: translateX(20px); */
+            /* transform: translateY(46px); */
+            
+            /* How to apply multiple transform properties */
+            /* transform: translateX(65%) translateY(100%) skew(49deg) rotate(0.37turn) ; */
+        }
+
+        .container{
+            width: 100vw;
+            height: 80vh;
+            border: 2px solid hsla(270, 39%, 37%, 0.329);
+        }
+        .box p{
+            font-size: 17px;
+            font-weight: 600;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-align: center;
+            text-decoration: underline;
+            text-decoration-thickness: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <p>Box</p>
+        </div>
+    </div>
+</body>
+</html>

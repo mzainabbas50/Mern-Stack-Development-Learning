@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Animation Property</title>
+
+
+    <style>
+
+        .container{
+            background-color: rgb(185, 176, 126);
+            width: 30vw;
+            height: 80vh;
+        }
+
+        .box{
+            width: 34px;
+            height: 45px;
+            /* animation-name: zainkaanimation;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+            animation-timing-function: cubic-bezier(0, 0, 0, 0.56);
+            animation-delay: 3s;
+            animation-direction: alternate-reverse;
+            animation-play-state: paused; */
+            /* SYNTAX:-
+             animation: name duration timing-function delay iteration-count direction fill-mode; */
+            animation: zainkaanimation 3s ease-in 3s 1, zain2 3s ease-in-out 3s 1;
+        }
+
+        @keyframes zainkaanimation {
+            from{
+                background-color: rgb(23, 25, 161);
+            }
+            
+            to{
+                transform: translate(1000px);
+                background-color: rgb(232, 247, 20);
+            }
+        }
+        @keyframes zain2 {
+            0%{
+                transform: rotate(100deg);
+            }
+            20%{
+                transform: rotate(200deg);
+            }
+            40%{
+                transform: rotate(220deg);
+            }
+            60%{
+                transform: rotate(240deg);
+            }
+            80%{
+                transform: rotate(300deg);
+            }
+            100%{
+                transform: rotate(310deg);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">BOX</div>
+    </div>
+</body>
+</html>

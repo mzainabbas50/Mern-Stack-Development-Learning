@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=9.0">
+    <title>CSS - Flexbox</title>
+    <style>
+
+        /* All properties of flexbox mentioned below will be applied on container. */
+        .container{
+            border: 2px solid red;
+            display: flex;/* means ab ap flexbox ki properties ka use kr sakhte ho */
+            height: 90vh;
+
+            /* content center main align hojae gha apni line main (horizontally center)*/
+            justify-content: center;
+
+            /* content apne container ke center main ajae gha (vertically center)*/
+            align-items: center;
+
+            /* NOTE::Flex direction property:- by default flex direction left to right hoti hai but yeh property use kr keh hum direction change kr sakhte hain. */
+
+            /* changes direction from left to right and make it in columns */
+            /* flex-direction: column; */
+
+            /* changes direction in columns but items will be reversed */
+            /* flex-direction: column-reverse; */
+
+            /* changes direction to default in row from left to right */
+            /* flex-direction: row; */
+
+            /* change direction of row in reverse direction */
+            /* flex-direction: row-reverse; */
+
+            /* NOTE::Flex-wrap property:- overflow nae honay de ghi.cheezain overflow kr keh hide honay se rokay ghi */
+
+            /* flex-wrap: wrap; items ko wrap kr keh unhain vertically show krde ghi */
+            /* flex-wrap: wrap; */
+
+            /* wrap hoga mgr reverse main neechay se upr wrap hoga. */
+            /* flex-wrap: wrap-reverse;*/
+
+            /* nowrap is a default property means wrap nahi karay gha. */
+            /* flex-wrap: nowrap; */
+
+            /* if more than one line or (multiple lines) we will use align-content instead of align-items */
+            /* align-content: center; */
+
+            /* NOTE::flex-flow:- it is use to write two things flex-direction and flex-wrap */
+            /* flex-flow: column wrap-reverse; */
+
+            /* flex box property use to give gaps inbetween elements */
+            /* gap: 30px; */
+            /* row-gap: 30px; */
+            /* column-gap: 20px; */
+            /* gap: 10px 30px; */ /* means: gap: row columns; */
+            
+
+
+        }
+
+        /* Some flexbox properties mentioned below will apply on items or elements. */
+        .item{
+            height: 92px;
+            width: 92px;
+            background-color: blueviolet;
+            border: 2px solid black;
+            margin: 4px;
+            color: white;
+            text-align: center;
+            font-size: 22px;
+            font-weight: 900;
+
+            /* flex-grow: 1; means saray item equal jagah lein ghe screen width ko dekhte hoe. (by default flex-grow: 0; hota hai)  */
+            /* flex-grow: 1; */
+            
+        }
+
+        /* flex-grow: 3; means yeh class wala item 3 items ki jagah le gha cuz iska flex-grow 3 hai tou yeh baki elements ke hisab se bara hoga.  */
+        /* .order-1{
+            flex-grow: 3;
+        } */
+
+        /* ORDER PROPERTY: Order jitna zyadah de don gha utna end main item display hoga.(default order 0 hota hai.) */
+    /*  .order-1{
+            order: 1;
+        }
+        .order-2{
+            order: 2;
+        }
+        .order-3{
+            order: 3;
+        } */
+
+        /* flex-shrink property:- means yeh element jiski class order-2 hai wo responsive honay pr means screen hoti honay pr twice the speed ke sath shrink hoga  */
+        /* .order-2{
+            flex-shrink: 2;
+        } */
+
+        /* align-self property:- means yeh alignment sirf ek element ki hogi unlike align-item jo saray elements pr apply hota hai.*/
+        /* .order-1{
+            align-self: flex-end;
+        } */
+    </style>
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="item order-2">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item order-1">6</div>
+            <div class="item">7</div>
+            <div class="item order-3">8</div>
+            <div class="item">9</div>
+            <div class="item">10</div>
+            <div class="item">11</div>
+        <!-- <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div>
+            <div class="item">11</div> -->
+        </div>
+    </main>
+</body>
+</html>

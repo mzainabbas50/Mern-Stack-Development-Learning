@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Grid - Part2</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            display: grid;
+            grid-template-areas: "nav nav nav"
+                                "side article article"
+                                "footer footer footer";
+        }
+
+        .items{
+            border: 2px solid red;
+            height: 55px;
+            /* width: 55px ;*/
+        }
+
+        .item1{
+            grid-area: nav;
+            background-color: rgb(51, 19, 19);
+        }
+        .item2{
+            grid-area: side;
+            background-color: lightblue;
+        }
+        .item3{
+            grid-area: article;
+            background-color: blueviolet;
+        }
+        .item4{
+            grid-area: footer;
+            background-color: rgb(212, 212, 112);
+        }
+        .item5{
+            grid-area: nav;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items item1"></div>
+        <div class="items item2"></div>
+        <div class="items item3"></div>
+        <div class="items item4"></div>
+        <div class="items item5"></div>
+    </div>
+</body>
+</html>

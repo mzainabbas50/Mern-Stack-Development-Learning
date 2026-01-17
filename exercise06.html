@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar using Flexbox</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            /* border: 2px solid black; */
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        
+        }
+        .logo{
+            padding: 20px;
+        }
+        
+        .items ul{
+            display: flex;
+            font-size: 16px;
+            font-weight: 550;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            gap: 22px;
+        }
+        .items ul li{
+            list-style: none;
+            
+        }
+        
+        .items ul li img{
+            width: 14px;
+        }
+        .items ul li .lang{
+            width: 30px;
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+            <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Frame-1-2.png" alt="logo">
+            </div>
+            
+            <div class="items">
+                <ul>
+                    <li>Product <a href="/"></a> <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li>Pricing <a href="/"></a> <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li>Resources <a href="/"></a> <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li>About us <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li><img class="lang" src="translate_5202126.png" alt=""></li>
+                </ul>
+                
+            </div>
+            
+        </nav>
+    </header>
+</body>
+</html>

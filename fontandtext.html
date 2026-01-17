@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Font and Text Properties</title>
+    <!-- including google fonts through link -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=TASA+Explorer&display=swap" rel="stylesheet">  -->
+    
+    <style>
+        /* Including google fonts through import */
+        @import url('https://fonts.googleapis.com/css2?family=TASA+Explorer&display=swap');
+
+        h1{
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+        p{
+            font-family: "TASA Explorer", sans-serif;
+            /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-style: italic;
+            font-weight: 500; */
+            font-size: 18px;
+            line-height: 1;/* used for two lines ke beech main kitna gap ae gha */
+            /* letter-spacing: 1px; *//* two letters ke beech main kitna space hoga */
+            
+        }
+        .indent{
+            text-indent: 50px;/* kitna gap dena hai text ki first line main. */
+        }
+        h2{
+            text-transform: uppercase;/* text ko lowercase uppercase capitalize etc krne ke kaam main ati hai */
+            text-decoration: underline;
+            text-decoration-color: blue;
+            text-decoration-style: solid;
+            text-decoration-thickness: 7px;
+            text-align: center;/* text ko kis trhn align krna hai jesay microsoft word main krte hain */
+
+        }
+        .lorem{
+            border: 2px solid red;
+            width: 145px;
+            word-break: break-all;
+            /* overflow: hidden;
+            text-overflow: ellipsis; */
+        }
+        
+
+
+    </style>
+</head>
+<body> 
+    <div>
+        <h1>Fonts</h1>
+        <h2>About Fonts</h2>
+        <p>This is a video on fonts.</p>
+        <p class="indent">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo et voluptatibus iusto commodi ad non, eligendi veniam facilis omnis officiis corrupti sed libero ducimus neque eveniet rem cum consequatur nemo, distinctio illo magnam? Nisi!</p>
+        <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Optio assumenda cum doloribus, aspernatur repudiandae maxime minima porro iusto amet veniam, fugiat quisquam. Similique ad error quod repellat eligendi, possimus expedita aperiam eum quis, quia illo repudiandae officia obcaecati molestias perferendis. Minus nihil nisi at numquam!</p>
+    </div>
+    
+</body>
+</html>

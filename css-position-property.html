@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Position Property</title>
+    <style>
+        /* CSS main by default position static hoti hai. Means is main top bottom left right z-index nae lg sakhte hain.(left bottom top right box move krwanay ko bolre hain.) */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .parent{
+            border: 3px solid purple;
+            padding: 43px;
+            margin: 34px;
+            position: absolute;
+            /* Exception: transform, filter or perspective properties can also make an element appear as positioned to its parent.*/
+            
+            /* transform: translate(0); */
+            /* filter: invert(0); */
+            /* perspective: 0em; */
+        }
+        .box{
+            border: 2px solid black;
+            height: 433px;
+            width: 80vw;
+            margin: 5px;
+            padding: 3px;
+        }
+        /* Position: absolute mtlb apne parent ke relative html element with position property will move.*/
+
+        /* Position: sticky; means element stick hogae gha apni place pr jo apne usse di hai */
+        .box1{
+            background-color: grey;
+            /* position: sticky;
+            top: 0px;
+            width: 100%;
+            height: 111px;
+            margin: 0px;
+            padding: 0px; */
+            position: absolute;
+            top: 0px;
+            left: 3px;
+            
+        }
+        /* position: Relative; property lagaty hain ta keh boxes move hojain top bottom left right z-index properties ke through */
+        .box2{
+            background-color: maroon;
+            /* position: relative;
+            top: 34px;
+            left: 46px; 
+            z-index: 1; */
+        } 
+        /* Position: fixed; means box ki position fixed hojae ghi jis point pr ap chahte hain even if you scroll the web page */
+        .box3{
+            background-color: rgb(54, 75, 75);
+            /* position: fixed;
+            bottom: 0px;
+            left: 8vw;
+            height: 111px; */
+        }
+        .box4{
+            background-color: silver;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+    </div>
+</body>
+</html>

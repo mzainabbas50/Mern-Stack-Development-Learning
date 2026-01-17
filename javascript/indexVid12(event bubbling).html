@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Bubbling</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+        }
+        .child{
+            background-color: rgb(204, 126, 31);
+            border: 2px solid white;
+            padding: 2px;
+            margin: 2px;
+            cursor: pointer;
+        }
+        .childcontainer{
+            background-color: rgb(129, 116, 73);
+            border: 2px solid white;
+            padding: 5px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        .container{
+            background-color: rgb(124, 93, 73);
+            border: 2px solid white;
+            padding: 2px;
+            margin: 2px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="childcontainer">
+            <div class="child">
+                I am a child
+            </div>
+        </div>
+    </div>
+
+
+    <!-- 
+    Q: what is event bubbling?
+    Ans: event bubbling is when you have hierarchy like below: ("container -> childcontainer -> child") so when you will click on anything inside the child the parents will be also clicked. This process is called event bubbling
+    
+    Q: what are the precautions to stop event bubbling?
+    Ans: stop event propagation.
+    -->
+
+
+    <script>
+        document.getElementsByClassName("child")[0].addEventListener("click", (e) => {
+            e.stopPropagation()
+            alert("Child was clicked");
+        });
+        document.getElementsByClassName("childcontainer")[0].addEventListener("click", (e) => {
+            /* e.stopPropagation() */
+            alert("Childcontainer was clicked");
+        });
+        document.getElementsByClassName("container")[0].addEventListener("click", () => {
+            alert("Container was clicked");
+        });
+    </script>
+</body>
+</html>

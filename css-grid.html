@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Grid</title>
+    <style>
+
+        .container{
+            border: 2px solid rgb(0, 0, 0);
+            display: grid;
+            width: 80vw;
+            height: 80vh;
+
+            /* this property shows the size of columns and no of columns [] indicates the name of columns you have given them. */
+            /* grid-template-columns: [pehla] 120px [dosra] 100px [teesra];  */
+
+            /* This property shows the size of rows and no of rows */
+            /* grid-template-rows: 100px 100px 100px;  */
+
+            /* fr is a unit used only in grid to divide width of container into 'N'-fractions  */
+            /* grid-template-columns: 1fr 2fr 1fr; */
+            /* or can be written as: */
+            /* grid-template-columns: repeat(4, 1fr); */
+
+            /* minmax property inside the grid means minimum size of cell to maximum sixe of cell. */
+            /* grid-template-columns: repeat(4, minmax(100px, 1fr)); */
+
+            /* grid-template-columns: repeat(4, 70px);
+            grid-template-rows: repeat(2, 70px); */
+
+            /* Gap property: for gaps inbetween elements */
+            /* gap: 22px 66px; */
+
+            /*NOTE:- used to align inside cell */
+            /* justify-items: center; */
+            /* align-items: center; */
+
+            /* Place-item property applies on both justify-item and align-item. */
+            /* place-items: center; */
+
+            /* only applied when container is big and grid is small. NOTE:- Applied on overall grid.*/
+            /* justify-content: center;
+            align-content: center; */
+
+            /* Place-Content Property applies on both justify-content and align-content mean both property are applied. */
+            /* place-content: center; */
+        }
+
+        .items{
+            border: 2px solid red;
+            height: 55px;
+            width: 55px;
+            box-sizing: border-box;
+        }
+
+            /* .item4{ */
+            /* defines items row kahan place krna hai item ko abhi row1 se row2 tk place hoa wa hai */
+            /* grid-row: 1/2 ;  */
+            /* or you can do same thing by using these properties */
+            /* grid-row-start: 1;
+            grid-row-end: 2; */
+
+            /* defines items column kahan place krna hai item ko abhi column 1 se column 2 tk place hoa wa hai */
+            /* grid-column: 1/2; */
+            /* or you can do same thing by using these properties */
+            /* grid-column-start: 1;
+            grid-column-end: 2; */
+        /* } */
+
+        /* .item1{
+            grid-row: 1/2;
+            grid-column: 1/2;
+        } */
+        
+        /* these properties are for each cell/items */
+        /* .item2{
+            align-self: start;
+            justify-self: end;
+        } */
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items item1">1</div>
+        <div class="items item2">2</div>
+        <div class="items item3">3</div>
+        <div class="items item4">4</div>
+        <div class="items item5">5</div>
+    </div>
+</body>
+</html>

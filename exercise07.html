@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Using CSS Grid</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            /* border: 2px solid black; */
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        
+        }
+        .logo{
+            padding: 20px;
+        }
+        
+        .items ul{
+            display: flex;
+            font-size: 16px;
+            font-weight: 550;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            gap: 22px;
+        }
+        .items ul li{
+            list-style: none;
+            
+        }
+        
+        .items ul li img{
+            width: 14px;
+        }
+        .items ul li .lang{
+            width: 30px;
+            
+        }
+
+        .upper {
+            text-align: center;
+            padding: 27px;
+            line-height: 3em;
+            margin-top: 50px;
+        } 
+        .upper .heading{
+            display: inline;
+            font-size: 60px;
+            font-weight: 500;
+            padding: 24px;
+            
+            
+        }
+        .upper img{
+            width: 120px;
+            
+        }
+        
+        .upper p{
+            font-size: 31px;
+            margin-top: 40px;
+            margin-left: 147px;
+            margin-right: 147px;
+        }
+        .upper a button{
+            border-radius: 6px;
+            padding: 14px;
+            margin-top: 27px;
+            background-color: rgb(78, 172, 248);
+            color: white;
+            font-weight: 900;
+            border: 2px solid rgb(78, 172, 248);
+            box-shadow: 5px 5px 20px 2px #888888 ;
+
+
+        }
+        .upper a button:hover{
+            background-color: #3a3a3a;
+            border: 2px solid #3a3a3a;
+        }
+
+        .upper a{
+            text-decoration: none;
+        }
+
+        .update{
+            display: flex;
+            margin-left: 150px;
+            margin-top: 89px;
+        }
+
+        .update img{
+            width: 60px;
+            height: 60px;
+            padding: 20px;
+            
+        }
+        .update h3{
+            padding: 10px;
+            margin-top: 15px;
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        .container{
+            /* border: 2px solid #888888; */
+            display: grid;
+            width: 70vw;
+            height: 90vh;
+            /* justify-items: center; */
+            /* align-items: center; */
+            margin-left: 147px;
+            grid-template-columns: 300px 300px 300px;
+            grid-template-rows: 200px 200px 200px;
+            
+            
+            
+            
+        }
+        .container .english{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items:center ;
+            
+            
+            
+
+            
+        }
+        .container .english h2{
+            margin-bottom: 30px;
+            
+            
+            
+        }
+        .container .english a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+            
+        }
+        
+        .container .deutsch{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items: center;
+            
+            
+
+            
+        }
+        
+        .container .deutsch h2{
+            margin-bottom: 12px;
+        }
+
+        .container .deutsch p{
+            text-align: center;
+            margin-bottom: 12px;
+            font-size: 14px;
+            font-weight: 400;
+            
+            
+
+        }
+        .container .deutsch a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+            
+        }
+
+        .container .espanol{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items: center;
+            
+            
+
+            
+        }
+        
+        .container .espanol h2{
+            margin-bottom: 12px;
+        }
+
+        .container .espanol p{
+            text-align: center;
+            margin-bottom: 12px;
+            font-size: 14px;
+            font-weight: 400;
+            
+            
+
+        }
+        .container .espanol a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+            
+        }
+
+        .container .french{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items: center;
+            
+            
+
+            
+        }
+        
+        .container .french h2{
+            margin-bottom: 12px;
+        }
+
+        .container .french p{
+            text-align: center;
+            margin-bottom: 12px;
+            font-size: 14px;
+            font-weight: 400;
+            
+            
+
+        }
+        .container .french a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+        }
+
+        .container .japanese
+        {
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items: center;
+            
+            
+
+            
+        }
+        
+        .container .japanese
+        h2{
+            margin-bottom: 30px;
+        }
+
+        .container .japanese
+        a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+        }
+
+
+        .container .korean {
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items: center;
+            
+            
+
+            
+        }
+        
+        .container .korean h2{
+            margin-bottom: 30px;
+        }
+
+        
+        .container .korean a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+        }
+
+        .container .mandirin{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items:center ;
+            
+            
+            
+            
+
+            
+        }
+        .container .mandirin h2{
+            margin-bottom: 30px;
+            text-align: center;
+            
+            
+            
+        }
+        .container .mandirin a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+        }
+
+        .container .chinese{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items:center ;
+            
+            
+            
+
+            
+        }
+        .container .chinese h2{
+            margin-bottom: 30px;
+            
+            
+            
+        }
+        .container .chinese a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+        }
+        
+
+        .container .portuguese{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items: center;
+            
+            
+
+            
+        }
+        
+        .container .portuguese h2{
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .container .portuguese p{
+            text-align: center;
+            margin-bottom: 12px;
+            font-size: 14px;
+            font-weight: 400;
+            
+            
+
+        }
+        .container .portuguese a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+        }
+
+        .container .italiano{
+            width: 140px;
+            height: 100px;
+            background-color: #d3d2d227;
+            padding: 40px;
+            justify-items: center;
+            
+            
+
+            
+        }
+        
+        .container .italiano h2{
+            margin-bottom: 12px;
+        }
+
+        .container .italiano p{
+            text-align: center;
+            margin-bottom: 12px;
+            font-size: 14px;
+            font-weight: 400;
+            
+            
+
+        }
+        .container .italiano a button{
+            margin-left: 12px;
+            font-weight: 600;
+            padding: 10px;
+            background-color: rgb(22, 161, 29);
+            border-radius: 6px;
+            border: none;
+            color: white;
+            box-shadow: 5px 5px 20px 5px #888888;
+            
+        }
+        @media screen and (max-width: 600px){
+            .container{
+                grid-template-columns: 200px;
+                grid-template-rows: repeat(10, 200px)
+            }
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+            <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Frame-1-2.png" alt="logo">
+            </div>
+            
+            <div class="items">
+                <ul>
+                    <li>Product <a href="/"></a> <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li>Pricing <a href="/"></a> <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li>Resources <a href="/"></a> <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li>About us <img src="angle-small-down_3916937.png" alt="Drop Down"></li>
+                    <li><img class="lang" src="translate_5202126.png" alt=""></li>
+                </ul>
+                
+            </div>
+            
+        </nav>
+    </header>
+    <main>
+        <div class="upper">
+        <h1 class="heading">Download <strong>UltraEdit</strong> for Windows</h1>
+        <img src="https://www.ultraedit.com/wp-content/uploads/2022/10/Reviews.png" alt="Review">
+        <p>Download and try UltraEdit before you buy it! This download includes the full Windows version of the text editor</p>
+        <a href="ue_english_64.exe"><button> DOWNLOAD MAC OR LINUX VERSION</button></a> 
+        </div>
+        <div class="update">
+        <img src="ultraedit-logo-png_seeklogo-202685.png" alt="logo">
+        <h3>Download UltraEdit <p>v2025.0.0.39 (released 2025-08-06) | Latest changes</p></h3>
+        </div>
+
+        <div class="container">
+
+            <div class="english">
+                <h2>English</h2>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+            <div class="deutsch">
+                <h2>Deutsch</h2>
+                <p>German</p>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a></div>
+            <div class="italiano">
+                <h2>Italiano</h2>
+                <p>Italian</p>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+            
+            <div class="espanol">
+                <h2>Espanol</h2>
+                <p>Spanish</p>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+            <div class="french">
+                <h2>Francais</h2>
+                <p>French</p>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+            <div class="portuguese">
+                <h2>Portugues Brasileiro</h2>
+                <p>Brazilian Portuguese</p>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+            <div class="japanese">
+                <h2>Japanese</h2>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+            <div class="korean">
+                <h2>Korean</h2>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+            <div class="chinese">
+                <h2>Chinese</h2>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+            <div class="mandirin">
+                <h2>Traditional Chinese</h2>
+                <a href="ue_english_64.exe"><button>Download 64-bit</button></a>
+            </div>
+
+        </div>
+        
+        
+    </main>
+</body>
+</html>

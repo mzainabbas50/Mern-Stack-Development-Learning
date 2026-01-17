@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>JavaScript DOM</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            This is a Box
+        </div>
+    </div>
+
+    <!-- DOM - Document Object Model -->
+    <!-- DOM isliye use krtay hain ta keh hum logon ka jo entire Html hai usko map kiya ja sakhay as document -->
+    <!--Tree like structure main apki entire Html ajati hai jb ap likhte hain Document.body  -->
+    <!--It is used to change any element or any properties of that element. eg: text, background-color etc -->
+
+
+    <script>
+        document.title = "Zain is a traveler";
+        console.log(document.title);
+        console.log(document.body);
+        document.body.style.backgroundColor = "rgb(255, 2, 176)";
+    </script>
+</body>
+</html>

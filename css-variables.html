@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS - Variables</title>
+    <style>
+
+        /* NOTE: Variable can be used for any of the Css property not only color or padding. */
+
+        /* Variables declare krdiye :root{} element main ta keh agr website main ek color bht zyadah jagah use horaha ho tou wo variables main ja kr change krdo aur sari website main wo change hojae gha. */
+
+        :root{ /* Root main jo bhi hota hai wo global variable hota h. */
+            --color: rgb(30, 29, 29);
+            --seccolor: rgb(68, 68, 73);
+            --padding: 34px;
+            --opacity: 0.4;
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* this is fallback variable which mean if code is unable to find var(--color) then black will be used. */
+        .nav{
+            background-color: var(--color, black);
+            color: white;
+        }
+        ul{
+            display: flex;
+            
+        }
+        ul li{
+            opacity: var(--opacity);
+            list-style: none;
+            /* padding: 34px; */
+            padding: var(--padding);
+            border: 2px solid var(--seccolor);
+            
+        }
+        /* This is local variable and if i will change gloabl variable it won't effect this block of Css cause we over ride it.*/
+        ul li:first-child{
+            --color: rgb(172, 172, 172);
+            background-color: var(--color);
+        }
+        .container{
+            background-color: var(--seccolor);
+            color: rgb(255, 255, 255);
+
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste voluptates beatae molestias id omnis rerum eligendi sit corrupti labore, fugiat ex at corporis possimus qui ratione repellat? Dolore, id vitae, earum consectetur quas veniam distinctio repellendus consequatur nisi est eum iure quo tempore animi sapiente quam quae non delectus! Vero ab debitis, numquam porro possimus magnam magni, nam, iure aut cum consequuntur ipsam eligendi similique repudiandae. Culpa, laudantium quas possimus quidem reiciendis explicabo nostrum?
+    </div>
+</body>
+</html>
